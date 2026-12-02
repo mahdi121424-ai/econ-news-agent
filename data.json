@@ -1,0 +1,85 @@
+{
+  "updated_at": "2026-12-02 08:54 UTC",
+  "markets": [
+    {
+      "name": "Gold (XAU/USD)",
+      "tv_symbol": "OANDA:XAUUSD",
+      "price": 3646.2,
+      "pct_change": 0.56,
+      "alert": null
+    },
+    {
+      "name": "EUR/USD",
+      "tv_symbol": "FX:EURUSD",
+      "price": 1.0866,
+      "pct_change": 0.04,
+      "alert": null
+    },
+    {
+      "name": "Bitcoin (BTC)",
+      "tv_symbol": "BINANCE:BTCUSDT",
+      "price": 59999.86,
+      "pct_change": 0.61,
+      "alert": null
+    },
+    {
+      "name": "S&P 500",
+      "tv_symbol": "SP:SPX",
+      "price": 7405.35,
+      "pct_change": 0.5,
+      "alert": null
+    }
+  ],
+  "high_impact": [],
+  "low_impact": [
+    {
+      "currency": "EUR",
+      "title": "French Gov Budget Balance",
+      "time": "02:45 UTC",
+      "forecast": "-",
+      "previous": "-159.2B"
+    },
+    {
+      "currency": "EUR",
+      "title": "Spanish Unemployment Change",
+      "time": "03:00 UTC",
+      "forecast": "14.2K",
+      "previous": "43.1K"
+    },
+    {
+      "currency": "EUR",
+      "title": "Italian Monthly Unemployment Rate",
+      "time": "04:00 UTC",
+      "forecast": "6.3%",
+      "previous": "6.3%"
+    },
+    {
+      "currency": "EUR",
+      "title": "Unemployment Rate",
+      "time": "05:00 UTC",
+      "forecast": "6.5%",
+      "previous": "6.5%"
+    },
+    {
+      "currency": "GBP",
+      "title": "MPC Member Mann Speaks",
+      "time": "05:05 UTC",
+      "forecast": "-",
+      "previous": "-"
+    },
+    {
+      "currency": "USD",
+      "title": "ADP Non-Farm Employment Change",
+      "time": "08:15 UTC",
+      "forecast": "80K",
+      "previous": "86K"
+    },
+    {
+      "currency": "USD",
+      "title": "Crude Oil Inventories",
+      "time": "10:30 UTC",
+      "forecast": "1.0M",
+      "previous": "1.1M"
+    }
+  ]
+}
