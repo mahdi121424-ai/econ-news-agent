@@ -4,23 +4,23 @@
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3683.3,
-      "pct_change": 0.15,
+      "price": 3685.2,
+      "pct_change": 0.21,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0824,
-      "pct_change": -0.21,
+      "price": 1.0823,
+      "pct_change": -0.22,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 55241.71,
-      "pct_change": -6.2,
-      "alert": "Price Run \u25bc -6.20%"
+      "price": 55181.4,
+      "pct_change": -6.32,
+      "alert": "Price Run \u25bc -6.32%"
     },
     {
       "name": "S&P 500",
