@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-03 09:32 UTC",
+  "updated_at": "2026-12-03 12:06 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3685.2,
-      "pct_change": 0.21,
-      "alert": null
+      "price": 3763.1,
+      "pct_change": 2.32,
+      "alert": "Price Run \u25b2 +2.32%"
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0823,
-      "pct_change": -0.22,
+      "price": 1.0832,
+      "pct_change": -0.13,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 55181.4,
-      "pct_change": -6.32,
-      "alert": "Price Run \u25bc -6.32%"
+      "price": 52237.99,
+      "pct_change": -11.32,
+      "alert": "Price Run \u25bc -11.32%"
     },
     {
       "name": "S&P 500",
@@ -80,13 +80,6 @@
       "time": "05:00 UTC",
       "forecast": "1.5%",
       "previous": "2.5%"
-    },
-    {
-      "currency": "EUR",
-      "title": "French 10-y Bond Auction",
-      "time": "05:18 UTC",
-      "forecast": "-",
-      "previous": "-"
     },
     {
       "currency": "USD",
