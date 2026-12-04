@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-03 22:31 UTC",
+  "updated_at": "2026-12-04 00:40 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3758.8,
-      "pct_change": 2.21,
-      "alert": "Price Run \u25b2 +2.21%"
+      "price": 3761.6,
+      "pct_change": 2.28,
+      "alert": "Price Run \u25b2 +2.28%"
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0818,
-      "pct_change": -0.26,
+      "price": 1.0813,
+      "pct_change": -0.03,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 54059.01,
-      "pct_change": -8.22,
-      "alert": "Price Run \u25bc -8.22%"
+      "price": 52893.81,
+      "pct_change": 0.18,
+      "alert": null
     },
     {
       "name": "S&P 500",
@@ -30,91 +30,64 @@
       "alert": null
     }
   ],
-  "high_impact": [],
+  "high_impact": [
+    {
+      "currency": "USD",
+      "title": "Average Hourly Earnings m/m",
+      "time": "08:30 UTC",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "currency": "USD",
+      "title": "Non-Farm Employment Change",
+      "time": "08:30 UTC",
+      "forecast": "92K",
+      "previous": "165K"
+    },
+    {
+      "currency": "USD",
+      "title": "Unemployment Rate",
+      "time": "08:30 UTC",
+      "forecast": "4.1%",
+      "previous": "4.1%"
+    }
+  ],
   "low_impact": [
     {
       "currency": "EUR",
-      "title": "Spanish Services PMI",
-      "time": "03:15 UTC",
-      "forecast": "56.1",
-      "previous": "57.2"
-    },
-    {
-      "currency": "EUR",
-      "title": "Italian Services PMI",
-      "time": "03:45 UTC",
-      "forecast": "51.8",
-      "previous": "52.0"
-    },
-    {
-      "currency": "EUR",
-      "title": "French Final Services PMI",
-      "time": "03:50 UTC",
-      "forecast": "46.6",
-      "previous": "46.6"
-    },
-    {
-      "currency": "EUR",
-      "title": "German Final Services PMI",
-      "time": "03:55 UTC",
-      "forecast": "54.0",
-      "previous": "54.0"
-    },
-    {
-      "currency": "EUR",
-      "title": "Final Services PMI",
-      "time": "04:00 UTC",
-      "forecast": "51.2",
-      "previous": "51.2"
+      "title": "French Industrial Production m/m",
+      "time": "02:45 UTC",
+      "forecast": "0.2%",
+      "previous": "-0.5%"
     },
     {
       "currency": "GBP",
-      "title": "Final Services PMI",
+      "title": "Construction PMI",
       "time": "04:30 UTC",
-      "forecast": "52.0",
-      "previous": "52.0"
+      "forecast": "44.2",
+      "previous": "43.6"
     },
     {
       "currency": "EUR",
-      "title": "PPI m/m",
+      "title": "Italian Retail Sales m/m",
       "time": "05:00 UTC",
-      "forecast": "1.5%",
-      "previous": "2.5%"
+      "forecast": "0.1%",
+      "previous": "0.1%"
     },
     {
-      "currency": "USD",
-      "title": "Challenger Job Cuts y/y",
-      "time": "05:30 UTC",
+      "currency": "EUR",
+      "title": "Retail Sales m/m",
+      "time": "05:00 UTC",
+      "forecast": "0.3%",
+      "previous": "-0.7%"
+    },
+    {
+      "currency": "EUR",
+      "title": "German Buba President Nagel Speaks",
+      "time": "09:30 UTC",
       "forecast": "-",
-      "previous": "-71.3%"
-    },
-    {
-      "currency": "USD",
-      "title": "Unemployment Claims",
-      "time": "08:30 UTC",
-      "forecast": "192K",
-      "previous": "189K"
-    },
-    {
-      "currency": "USD",
-      "title": "Final Services PMI",
-      "time": "09:45 UTC",
-      "forecast": "54.7",
-      "previous": "54.7"
-    },
-    {
-      "currency": "USD",
-      "title": "Factory Orders m/m",
-      "time": "10:00 UTC",
-      "forecast": "0.4%",
-      "previous": "1.8%"
-    },
-    {
-      "currency": "USD",
-      "title": "Natural Gas Storage",
-      "time": "10:30 UTC",
-      "forecast": "-22B",
-      "previous": "-24B"
+      "previous": "-"
     }
   ]
 }
