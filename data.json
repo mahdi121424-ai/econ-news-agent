@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 22:45 UTC",
+  "updated_at": "2026-12-05 08:13 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
@@ -18,9 +18,9 @@
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 47195.61,
-      "pct_change": -10.62,
-      "alert": "Price Run \u25bc -10.62%"
+      "price": 44657.96,
+      "pct_change": -1.46,
+      "alert": null
     },
     {
       "name": "S&P 500",
@@ -30,64 +30,6 @@
       "alert": null
     }
   ],
-  "high_impact": [
-    {
-      "currency": "USD",
-      "title": "Average Hourly Earnings m/m",
-      "time": "08:30 UTC",
-      "forecast": "0.3%",
-      "previous": "0.4%"
-    },
-    {
-      "currency": "USD",
-      "title": "Non-Farm Employment Change",
-      "time": "08:30 UTC",
-      "forecast": "92K",
-      "previous": "165K"
-    },
-    {
-      "currency": "USD",
-      "title": "Unemployment Rate",
-      "time": "08:30 UTC",
-      "forecast": "4.1%",
-      "previous": "4.1%"
-    }
-  ],
-  "low_impact": [
-    {
-      "currency": "EUR",
-      "title": "French Industrial Production m/m",
-      "time": "02:45 UTC",
-      "forecast": "0.2%",
-      "previous": "-0.5%"
-    },
-    {
-      "currency": "GBP",
-      "title": "Construction PMI",
-      "time": "04:30 UTC",
-      "forecast": "44.2",
-      "previous": "43.6"
-    },
-    {
-      "currency": "EUR",
-      "title": "Italian Retail Sales m/m",
-      "time": "05:00 UTC",
-      "forecast": "0.1%",
-      "previous": "0.1%"
-    },
-    {
-      "currency": "EUR",
-      "title": "Retail Sales m/m",
-      "time": "05:00 UTC",
-      "forecast": "0.3%",
-      "previous": "-0.7%"
-    },
-    {
-      "currency": "EUR",
-      "title": "German Buba President Nagel Speaks",
-      "time": "09:30 UTC",
-      "forecast": "-",
-      "previous": "-"
-    }
-  ]
+  "high_impact": [],
+  "low_impact": []
 }
