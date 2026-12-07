@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-07 16:52 UTC",
+  "updated_at": "2026-12-07 17:54 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3785.9,
-      "pct_change": -0.16,
+      "price": 3776.9,
+      "pct_change": -0.4,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.087,
-      "pct_change": 0.42,
+      "price": 1.0873,
+      "pct_change": 0.46,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 47391.98,
-      "pct_change": 2.22,
+      "price": 47315.28,
+      "pct_change": 2.01,
       "alert": null
     },
     {
       "name": "S&P 500",
       "tv_symbol": "SP:SPX",
-      "price": 7227.07,
-      "pct_change": -0.44,
+      "price": 7201.7,
+      "pct_change": -0.79,
       "alert": null
     }
   ],
@@ -93,7 +93,7 @@
       "currency": "USD",
       "title": "Consumer Credit m/m",
       "time": "15:00 UTC",
-      "forecast": "13.3B",
+      "forecast": "12.6B",
       "previous": "27.8B"
     },
     {
