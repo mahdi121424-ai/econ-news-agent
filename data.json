@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-07 07:25 UTC",
+  "updated_at": "2026-12-07 08:32 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3790.9,
-      "pct_change": -0.03,
+      "price": 3814.7,
+      "pct_change": 0.6,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0833,
-      "pct_change": 0.09,
+      "price": 1.0848,
+      "pct_change": 0.23,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 48088.72,
-      "pct_change": 3.72,
-      "alert": "Price Run \u25b2 +3.72%"
+      "price": 48413.17,
+      "pct_change": 4.38,
+      "alert": "Price Run \u25b2 +4.38%"
     },
     {
       "name": "S&P 500",
@@ -50,7 +50,7 @@
     {
       "currency": "GBP",
       "title": "Lloyds HPI m/m",
-      "time": "02:00 UTC",
+      "time": "02:04 UTC",
       "forecast": "0.2%",
       "previous": "-0.6%"
     },
