@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-07 23:47 UTC",
+  "updated_at": "2026-12-08 00:49 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3804.4,
-      "pct_change": 0.33,
+      "price": 3796.2,
+      "pct_change": 0.11,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
       "price": 1.0873,
-      "pct_change": 0.46,
+      "pct_change": -0.02,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 47551.26,
-      "pct_change": 2.52,
-      "alert": "Price Run \u25b2 +2.52%"
+      "price": 46802.86,
+      "pct_change": -1.24,
+      "alert": null
     },
     {
       "name": "S&P 500",
@@ -30,78 +30,84 @@
       "alert": null
     }
   ],
-  "high_impact": [
-    {
-      "currency": "EUR",
-      "title": "ECB President-Designate Hernandez de Cos Speaks",
-      "time": "08:30 UTC",
-      "forecast": "-",
-      "previous": "-"
-    }
-  ],
+  "high_impact": [],
   "low_impact": [
     {
       "currency": "EUR",
-      "title": "German Factory Orders m/m",
+      "title": "German Industrial Production m/m",
       "time": "02:00 UTC",
-      "forecast": "0.9%",
-      "previous": "4.4%"
+      "forecast": "-0.1%",
+      "previous": "0.7%"
+    },
+    {
+      "currency": "EUR",
+      "title": "French Trade Balance",
+      "time": "02:45 UTC",
+      "forecast": "-6.4B",
+      "previous": "-7.3B"
     },
     {
       "currency": "GBP",
-      "title": "Lloyds HPI m/m",
-      "time": "02:04 UTC",
-      "forecast": "0.2%",
-      "previous": "-0.6%"
-    },
-    {
-      "currency": "EUR",
-      "title": "Sentix Investor Confidence",
-      "time": "04:30 UTC",
-      "forecast": "1.9",
-      "previous": "2.4"
-    },
-    {
-      "currency": "EUR",
-      "title": "Final Employment Change q/q",
-      "time": "05:00 UTC",
-      "forecast": "0.0%",
-      "previous": "0.0%"
-    },
-    {
-      "currency": "EUR",
-      "title": "Revised GDP q/q",
-      "time": "05:00 UTC",
-      "forecast": "0.4%",
-      "previous": "0.4%"
-    },
-    {
-      "currency": "GBP",
-      "title": "MPC Member Breeden Speaks",
-      "time": "05:30 UTC",
+      "title": "10-y Bond Auction",
+      "time": "05:33 UTC",
       "forecast": "-",
-      "previous": "-"
+      "previous": "5.27|3.4"
     },
     {
-      "currency": "GBP",
-      "title": "MPC Member Ramsden Speaks",
-      "time": "06:30 UTC",
+      "currency": "USD",
+      "title": "NFIB Small Business Index",
+      "time": "06:00 UTC",
+      "forecast": "98.0",
+      "previous": "97.8"
+    },
+    {
+      "currency": "USD",
+      "title": "ADP Weekly Employment Change",
+      "time": "08:15 UTC",
       "forecast": "-",
       "previous": "-"
     },
     {
       "currency": "USD",
-      "title": "Consumer Credit m/m",
-      "time": "15:00 UTC",
-      "forecast": "12.6B",
-      "previous": "27.8B"
+      "title": "ADP Weekly Employment Change",
+      "time": "08:16 UTC",
+      "forecast": "-",
+      "previous": "21.0K"
     },
     {
-      "currency": "GBP",
-      "title": "BRC Retail Sales Monitor y/y",
-      "time": "19:01 UTC",
-      "forecast": "1.3%",
-      "previous": "1.1%"
+      "currency": "USD",
+      "title": "Revised Nonfarm Productivity q/q",
+      "time": "08:30 UTC",
+      "forecast": "4.5%",
+      "previous": "3.6%"
+    },
+    {
+      "currency": "USD",
+      "title": "Revised Unit Labor Costs q/q",
+      "time": "08:30 UTC",
+      "forecast": "-1.4%",
+      "previous": "-0.7%"
+    },
+    {
+      "currency": "USD",
+      "title": "Trade Balance",
+      "time": "08:30 UTC",
+      "forecast": "-119.3B",
+      "previous": "-105.0B"
+    },
+    {
+      "currency": "USD",
+      "title": "10-y Bond Auction",
+      "time": "13:01 UTC",
+      "forecast": "-",
+      "previous": "5.02|2.5"
+    },
+    {
+      "currency": "USD",
+      "title": "API Weekly Statistical Bulletin",
+      "time": "16:30 UTC",
+      "forecast": "-",
+      "previous": "-"
     }
   ]
 }
