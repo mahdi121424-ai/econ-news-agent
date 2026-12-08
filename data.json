@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08 12:58 UTC",
+  "updated_at": "2026-12-08 14:14 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3792.9,
-      "pct_change": -0.19,
+      "price": 3797.1,
+      "pct_change": -0.08,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0848,
-      "pct_change": -0.25,
+      "price": 1.0859,
+      "pct_change": -0.15,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 47651.36,
-      "pct_change": 0.55,
+      "price": 47631.18,
+      "pct_change": 0.52,
       "alert": null
     },
     {
@@ -63,16 +63,16 @@
     {
       "currency": "USD",
       "title": "ADP Weekly Employment Change",
-      "time": "08:15 UTC",
+      "time": "08:14 UTC",
       "forecast": "-",
-      "previous": "-"
+      "previous": "21.0K"
     },
     {
       "currency": "USD",
       "title": "ADP Weekly Employment Change",
-      "time": "08:16 UTC",
+      "time": "08:15 UTC",
       "forecast": "-",
-      "previous": "21.0K"
+      "previous": "16.5K"
     },
     {
       "currency": "USD",
