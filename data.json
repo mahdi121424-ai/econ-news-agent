@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08 23:48 UTC",
+  "updated_at": "2026-12-09 00:55 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3778.2,
-      "pct_change": -0.58,
+      "price": 3793.2,
+      "pct_change": -0.18,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0867,
-      "pct_change": -0.08,
+      "price": 1.0864,
+      "pct_change": -0.04,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 47360.82,
-      "pct_change": -0.06,
+      "price": 47429.89,
+      "pct_change": 0.3,
       "alert": null
     },
     {
@@ -30,84 +30,85 @@
       "alert": null
     }
   ],
-  "high_impact": [],
+  "high_impact": [
+    {
+      "currency": "USD",
+      "title": "Federal Funds Rate",
+      "time": "14:00 UTC",
+      "forecast": "4.25%",
+      "previous": "4.00%"
+    },
+    {
+      "currency": "USD",
+      "title": "FOMC Economic Projections",
+      "time": "14:00 UTC",
+      "forecast": "-",
+      "previous": "-"
+    },
+    {
+      "currency": "USD",
+      "title": "FOMC Statement",
+      "time": "14:00 UTC",
+      "forecast": "-",
+      "previous": "-"
+    },
+    {
+      "currency": "USD",
+      "title": "FOMC Press Conference",
+      "time": "14:30 UTC",
+      "forecast": "-",
+      "previous": "-"
+    }
+  ],
   "low_impact": [
     {
       "currency": "EUR",
-      "title": "German Industrial Production m/m",
+      "title": "German Trade Balance",
       "time": "02:00 UTC",
-      "forecast": "-0.1%",
-      "previous": "0.7%"
-    },
-    {
-      "currency": "EUR",
-      "title": "French Trade Balance",
-      "time": "02:45 UTC",
-      "forecast": "-6.4B",
-      "previous": "-7.3B"
+      "forecast": "16.7B",
+      "previous": "15.6B"
     },
     {
       "currency": "GBP",
-      "title": "10-y Bond Auction",
-      "time": "05:02 UTC",
-      "forecast": "-",
-      "previous": "5.27|3.4"
-    },
-    {
-      "currency": "USD",
-      "title": "NFIB Small Business Index",
-      "time": "06:00 UTC",
-      "forecast": "98.0",
-      "previous": "97.8"
-    },
-    {
-      "currency": "USD",
-      "title": "ADP Weekly Employment Change",
-      "time": "08:14 UTC",
-      "forecast": "-",
-      "previous": "21.0K"
-    },
-    {
-      "currency": "USD",
-      "title": "ADP Weekly Employment Change",
-      "time": "08:15 UTC",
-      "forecast": "-",
-      "previous": "16.5K"
-    },
-    {
-      "currency": "USD",
-      "title": "Revised Nonfarm Productivity q/q",
-      "time": "08:30 UTC",
-      "forecast": "4.5%",
-      "previous": "3.6%"
-    },
-    {
-      "currency": "USD",
-      "title": "Revised Unit Labor Costs q/q",
-      "time": "08:30 UTC",
-      "forecast": "-1.4%",
-      "previous": "-0.7%"
-    },
-    {
-      "currency": "USD",
-      "title": "Trade Balance",
-      "time": "08:30 UTC",
-      "forecast": "-119.3B",
-      "previous": "-105.0B"
-    },
-    {
-      "currency": "USD",
-      "title": "10-y Bond Auction",
-      "time": "13:01 UTC",
-      "forecast": "-",
-      "previous": "5.02|2.5"
-    },
-    {
-      "currency": "USD",
-      "title": "API Weekly Statistical Bulletin",
-      "time": "16:30 UTC",
+      "title": "MPC Member Breeden Speaks",
+      "time": "05:00 UTC",
       "forecast": "-",
       "previous": "-"
+    },
+    {
+      "currency": "USD",
+      "title": "Existing Home Sales",
+      "time": "10:00 UTC",
+      "forecast": "3.65B",
+      "previous": "3.75M"
+    },
+    {
+      "currency": "USD",
+      "title": "Final Wholesale Inventories m/m",
+      "time": "10:00 UTC",
+      "forecast": "0.8%",
+      "previous": "0.9%"
+    },
+    {
+      "currency": "USD",
+      "title": "Crude Oil Inventories",
+      "time": "10:30 UTC",
+      "forecast": "1.5M",
+      "previous": "3.3M"
+    },
+    {
+      "currency": "EUR",
+      "title": "German Buba President Nagel Speaks",
+      "time": "13:00 UTC",
+      "forecast": "-",
+      "previous": "-"
+    },
+    {
+      "currency": "GBP",
+      "title": "RICS House Price Balance",
+      "time": "19:01 UTC",
+      "forecast": "-37%",
+      "previous": "-36%"
     }
   ]
 }
