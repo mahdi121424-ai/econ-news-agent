@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-09 15:12 UTC",
+  "updated_at": "2026-12-09 17:03 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3817.5,
-      "pct_change": 0.3,
+      "price": 3815.8,
+      "pct_change": 0.26,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0893,
-      "pct_change": 0.23,
+      "price": 1.0877,
+      "pct_change": 0.08,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 50617.44,
-      "pct_change": 7.04,
-      "alert": "Price Run \u25b2 +7.04%"
+      "price": 50785.84,
+      "pct_change": 7.4,
+      "alert": "Price Run \u25b2 +7.40%"
     },
     {
       "name": "S&P 500",
       "tv_symbol": "SP:SPX",
-      "price": 7283.63,
-      "pct_change": 0.61,
+      "price": 7239.26,
+      "pct_change": -0.0,
       "alert": null
     }
   ],
@@ -79,7 +79,7 @@
       "currency": "USD",
       "title": "Existing Home Sales",
       "time": "10:00 UTC",
-      "forecast": "3.65B",
+      "forecast": "3.65M",
       "previous": "3.75M"
     },
     {
