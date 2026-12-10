@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-09 23:54 UTC",
+  "updated_at": "2026-12-10 01:09 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3862.9,
-      "pct_change": 1.5,
-      "alert": "Price Run \u25b2 +1.50%"
+      "price": 3841.3,
+      "pct_change": 0.93,
+      "alert": "Price Run \u25b2 +0.93%"
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0897,
-      "pct_change": 0.26,
+      "price": 1.0884,
+      "pct_change": -0.09,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 50468.38,
-      "pct_change": 6.73,
-      "alert": "Price Run \u25b2 +6.73%"
+      "price": 49822.57,
+      "pct_change": -1.21,
+      "alert": null
     },
     {
       "name": "S&P 500",
@@ -33,82 +33,75 @@
   "high_impact": [
     {
       "currency": "USD",
-      "title": "Federal Funds Rate",
-      "time": "14:00 UTC",
-      "forecast": "4.25%",
-      "previous": "4.00%"
+      "title": "Core CPI m/m",
+      "time": "08:30 UTC",
+      "forecast": "0.2%",
+      "previous": "0.3%"
     },
     {
       "currency": "USD",
-      "title": "FOMC Economic Projections",
-      "time": "14:00 UTC",
-      "forecast": "-",
-      "previous": "-"
+      "title": "Core CPI y/y",
+      "time": "08:30 UTC",
+      "forecast": "2.9%",
+      "previous": "2.6%"
     },
     {
       "currency": "USD",
-      "title": "FOMC Statement",
-      "time": "14:00 UTC",
-      "forecast": "-",
-      "previous": "-"
+      "title": "CPI m/m",
+      "time": "08:30 UTC",
+      "forecast": "-0.1%",
+      "previous": "0.4%"
     },
     {
       "currency": "USD",
-      "title": "FOMC Press Conference",
-      "time": "14:30 UTC",
-      "forecast": "-",
-      "previous": "-"
+      "title": "CPI y/y",
+      "time": "08:30 UTC",
+      "forecast": "3.7%",
+      "previous": "3.7%"
     }
   ],
   "low_impact": [
     {
       "currency": "EUR",
-      "title": "German Trade Balance",
+      "title": "German Final CPI m/m",
       "time": "02:00 UTC",
-      "forecast": "16.7B",
-      "previous": "15.6B"
-    },
-    {
-      "currency": "GBP",
-      "title": "MPC Member Breeden Speaks",
-      "time": "05:00 UTC",
-      "forecast": "-",
-      "previous": "-"
-    },
-    {
-      "currency": "USD",
-      "title": "Existing Home Sales",
-      "time": "10:00 UTC",
-      "forecast": "3.65M",
-      "previous": "3.75M"
-    },
-    {
-      "currency": "USD",
-      "title": "Final Wholesale Inventories m/m",
-      "time": "10:00 UTC",
-      "forecast": "0.8%",
-      "previous": "0.9%"
-    },
-    {
-      "currency": "USD",
-      "title": "Crude Oil Inventories",
-      "time": "10:30 UTC",
-      "forecast": "1.5M",
-      "previous": "3.3M"
+      "forecast": "-0.5%",
+      "previous": "-0.5%"
     },
     {
       "currency": "EUR",
-      "title": "German Buba President Nagel Speaks",
-      "time": "13:00 UTC",
+      "title": "Eurogroup Meetings",
+      "time": "05:15 UTC",
       "forecast": "-",
       "previous": "-"
     },
     {
-      "currency": "GBP",
-      "title": "RICS House Price Balance",
-      "time": "19:01 UTC",
-      "forecast": "-37%",
-      "previous": "-36%"
+      "currency": "USD",
+      "title": "Unemployment Claims",
+      "time": "08:30 UTC",
+      "forecast": "192K",
+      "previous": "181K"
+    },
+    {
+      "currency": "USD",
+      "title": "Natural Gas Storage",
+      "time": "10:30 UTC",
+      "forecast": "-27B",
+      "previous": "-24B"
+    },
+    {
+      "currency": "USD",
+      "title": "30-y Bond Auction",
+      "time": "13:01 UTC",
+      "forecast": "-",
+      "previous": "5.44|2.4"
+    },
+    {
+      "currency": "USD",
+      "title": "Federal Budget Balance",
+      "time": "14:00 UTC",
+      "forecast": "-264.7B",
+      "previous": "-404.1B"
     }
   ]
 }
