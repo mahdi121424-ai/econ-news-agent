@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-10 18:23 UTC",
+  "updated_at": "2026-12-10 19:57 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3745.2,
-      "pct_change": -1.92,
-      "alert": "Price Run \u25bc -1.92%"
+      "price": 3725.1,
+      "pct_change": -2.45,
+      "alert": "Price Run \u25bc -2.45%"
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0796,
-      "pct_change": -0.9,
-      "alert": "Price Run \u25bc -0.90%"
+      "price": 1.0764,
+      "pct_change": -1.18,
+      "alert": "Price Run \u25bc -1.18%"
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 47621.57,
-      "pct_change": -5.58,
-      "alert": "Price Run \u25bc -5.58%"
+      "price": 47397.73,
+      "pct_change": -6.02,
+      "alert": "Price Run \u25bc -6.02%"
     },
     {
       "name": "S&P 500",
       "tv_symbol": "SP:SPX",
-      "price": 7078.23,
-      "pct_change": -1.77,
-      "alert": "Price Run \u25bc -1.77%"
+      "price": 7067.02,
+      "pct_change": -1.93,
+      "alert": "Price Run \u25bc -1.93%"
     }
   ],
   "high_impact": [
@@ -99,7 +99,7 @@
     {
       "currency": "USD",
       "title": "Federal Budget Balance",
-      "time": "14:00 UTC",
+      "time": "13:58 UTC",
       "forecast": "-264.7B",
       "previous": "-404.1B"
     }
