@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-10 23:57 UTC",
+  "updated_at": "2026-12-11 01:14 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3691.7,
-      "pct_change": -3.32,
-      "alert": "Price Run \u25bc -3.32%"
+      "price": 3695.0,
+      "pct_change": -3.23,
+      "alert": "Price Run \u25bc -3.23%"
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0763,
-      "pct_change": -1.19,
-      "alert": "Price Run \u25bc -1.19%"
+      "price": 1.0774,
+      "pct_change": 0.08,
+      "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 46895.77,
-      "pct_change": -7.02,
-      "alert": "Price Run \u25bc -7.02%"
+      "price": 47282.71,
+      "pct_change": 0.85,
+      "alert": null
     },
     {
       "name": "S&P 500",
@@ -32,76 +32,104 @@
   ],
   "high_impact": [
     {
-      "currency": "USD",
-      "title": "Core CPI m/m",
-      "time": "08:30 UTC",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "currency": "USD",
-      "title": "Core CPI y/y",
-      "time": "08:30 UTC",
-      "forecast": "2.9%",
-      "previous": "2.6%"
-    },
-    {
-      "currency": "USD",
-      "title": "CPI m/m",
-      "time": "08:30 UTC",
-      "forecast": "-0.1%",
-      "previous": "0.4%"
-    },
-    {
-      "currency": "USD",
-      "title": "CPI y/y",
-      "time": "08:30 UTC",
-      "forecast": "3.7%",
-      "previous": "3.7%"
+      "currency": "GBP",
+      "title": "GDP m/m",
+      "time": "02:00 UTC",
+      "forecast": "0.1%",
+      "previous": "0.2%"
     }
   ],
   "low_impact": [
     {
-      "currency": "EUR",
-      "title": "German Final CPI m/m",
+      "currency": "GBP",
+      "title": "Construction Output m/m",
       "time": "02:00 UTC",
-      "forecast": "-0.5%",
-      "previous": "-0.5%"
+      "forecast": "-0.3%",
+      "previous": "0.8%"
+    },
+    {
+      "currency": "GBP",
+      "title": "Goods Trade Balance",
+      "time": "02:00 UTC",
+      "forecast": "-21.0B",
+      "previous": "-22.3B"
+    },
+    {
+      "currency": "GBP",
+      "title": "Index of Services 3m/3m",
+      "time": "02:00 UTC",
+      "forecast": "0.6%",
+      "previous": "0.9%"
+    },
+    {
+      "currency": "GBP",
+      "title": "Industrial Production m/m",
+      "time": "02:00 UTC",
+      "forecast": "-0.1%",
+      "previous": "0.3%"
+    },
+    {
+      "currency": "GBP",
+      "title": "Manufacturing Production m/m",
+      "time": "02:00 UTC",
+      "forecast": "0.0%",
+      "previous": "0.7%"
     },
     {
       "currency": "EUR",
-      "title": "Eurogroup Meetings",
+      "title": "French Final CPI m/m",
+      "time": "02:45 UTC",
+      "forecast": "-0.7%",
+      "previous": "-0.7%"
+    },
+    {
+      "currency": "EUR",
+      "title": "Italian Industrial Production m/m",
+      "time": "04:00 UTC",
+      "forecast": "-0.2%",
+      "previous": "1.2%"
+    },
+    {
+      "currency": "GBP",
+      "title": "Consumer Inflation Expectations",
+      "time": "04:30 UTC",
+      "forecast": "-",
+      "previous": "3.2%"
+    },
+    {
+      "currency": "EUR",
+      "title": "Italian Quarterly Unemployment Rate",
+      "time": "05:00 UTC",
+      "forecast": "5.6%",
+      "previous": "5.6%"
+    },
+    {
+      "currency": "EUR",
+      "title": "ECOFIN Meetings",
       "time": "05:15 UTC",
       "forecast": "-",
       "previous": "-"
     },
     {
       "currency": "USD",
-      "title": "Unemployment Claims",
-      "time": "08:30 UTC",
-      "forecast": "192K",
-      "previous": "181K"
-    },
-    {
-      "currency": "USD",
-      "title": "Natural Gas Storage",
-      "time": "10:30 UTC",
-      "forecast": "-27B",
-      "previous": "-24B"
-    },
-    {
-      "currency": "USD",
-      "title": "30-y Bond Auction",
-      "time": "13:01 UTC",
+      "title": "FOMC Member Barkin Speaks",
+      "time": "09:40 UTC",
       "forecast": "-",
-      "previous": "5.44|2.4"
+      "previous": "-"
     },
     {
       "currency": "USD",
-      "title": "Federal Budget Balance",
-      "time": "13:58 UTC",
-      "forecast": "-264.7B",
-      "previous": "-404.1B"
+      "title": "FOMC Member Goolsbee Speaks",
+      "time": "09:40 UTC",
+      "forecast": "-",
+      "previous": "-"
+    },
+    {
+      "currency": "USD",
+      "title": "FOMC Member Cook Speaks",
+      "time": "14:15 UTC",
+      "forecast": "-",
+      "previous": "-"
     }
   ]
 }
