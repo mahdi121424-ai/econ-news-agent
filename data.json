@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 22:55 UTC",
+  "updated_at": "2026-12-12 08:39 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
@@ -18,8 +18,8 @@
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 46830.63,
-      "pct_change": -0.11,
+      "price": 47415.28,
+      "pct_change": 1.01,
       "alert": null
     },
     {
@@ -30,106 +30,6 @@
       "alert": null
     }
   ],
-  "high_impact": [
-    {
-      "currency": "GBP",
-      "title": "GDP m/m",
-      "time": "02:00 UTC",
-      "forecast": "0.1%",
-      "previous": "0.2%"
-    }
-  ],
-  "low_impact": [
-    {
-      "currency": "GBP",
-      "title": "Construction Output m/m",
-      "time": "02:00 UTC",
-      "forecast": "-0.3%",
-      "previous": "0.8%"
-    },
-    {
-      "currency": "GBP",
-      "title": "Goods Trade Balance",
-      "time": "02:00 UTC",
-      "forecast": "-21.0B",
-      "previous": "-22.3B"
-    },
-    {
-      "currency": "GBP",
-      "title": "Index of Services 3m/3m",
-      "time": "02:00 UTC",
-      "forecast": "0.6%",
-      "previous": "0.9%"
-    },
-    {
-      "currency": "GBP",
-      "title": "Industrial Production m/m",
-      "time": "02:00 UTC",
-      "forecast": "-0.1%",
-      "previous": "0.3%"
-    },
-    {
-      "currency": "GBP",
-      "title": "Manufacturing Production m/m",
-      "time": "02:00 UTC",
-      "forecast": "0.0%",
-      "previous": "0.7%"
-    },
-    {
-      "currency": "EUR",
-      "title": "French Final CPI m/m",
-      "time": "02:45 UTC",
-      "forecast": "-0.7%",
-      "previous": "-0.7%"
-    },
-    {
-      "currency": "EUR",
-      "title": "Italian Industrial Production m/m",
-      "time": "04:00 UTC",
-      "forecast": "-0.2%",
-      "previous": "1.2%"
-    },
-    {
-      "currency": "GBP",
-      "title": "Consumer Inflation Expectations",
-      "time": "04:30 UTC",
-      "forecast": "-",
-      "previous": "3.2%"
-    },
-    {
-      "currency": "EUR",
-      "title": "Italian Quarterly Unemployment Rate",
-      "time": "05:00 UTC",
-      "forecast": "5.6%",
-      "previous": "5.6%"
-    },
-    {
-      "currency": "EUR",
-      "title": "ECOFIN Meetings",
-      "time": "05:15 UTC",
-      "forecast": "-",
-      "previous": "-"
-    },
-    {
-      "currency": "USD",
-      "title": "FOMC Member Barkin Speaks",
-      "time": "09:40 UTC",
-      "forecast": "-",
-      "previous": "-"
-    },
-    {
-      "currency": "USD",
-      "title": "FOMC Member Goolsbee Speaks",
-      "time": "09:40 UTC",
-      "forecast": "-",
-      "previous": "-"
-    },
-    {
-      "currency": "USD",
-      "title": "FOMC Member Cook Speaks",
-      "time": "14:15 UTC",
-      "forecast": "-",
-      "previous": "-"
-    }
-  ]
+  "high_impact": [],
+  "low_impact": []
 }
