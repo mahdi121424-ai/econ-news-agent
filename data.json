@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-13 23:49 UTC",
+  "updated_at": "2026-12-14 01:04 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3759.0,
-      "pct_change": 0.19,
+      "price": 3760.8,
+      "pct_change": 0.23,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0791,
-      "pct_change": 0.24,
+      "price": 1.0789,
+      "pct_change": 0.01,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 47577.42,
-      "pct_change": -0.07,
+      "price": 47713.74,
+      "pct_change": 0.29,
       "alert": null
     },
     {
@@ -33,11 +33,18 @@
   "high_impact": [],
   "low_impact": [
     {
-      "currency": "GBP",
-      "title": "Rightmove HPI m/m",
-      "time": "19:01 UTC",
+      "currency": "USD",
+      "title": "FOMC Member Musalem Speaks",
+      "time": "08:30 UTC",
       "forecast": "-",
-      "previous": "-1.8%"
+      "previous": "-"
+    },
+    {
+      "currency": "GBP",
+      "title": "CB Leading Index m/m",
+      "time": "09:30 UTC",
+      "forecast": "-",
+      "previous": "-0.1%"
     }
   ]
 }
