@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15 22:59 UTC",
+  "updated_at": "2026-12-16 00:10 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3724.9,
-      "pct_change": 0.03,
+      "price": 3715.9,
+      "pct_change": -0.22,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0768,
-      "pct_change": 0.22,
+      "price": 1.0763,
+      "pct_change": 0.01,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 45011.02,
-      "pct_change": -1.51,
+      "price": 44132.41,
+      "pct_change": -0.24,
       "alert": null
     },
     {
@@ -33,117 +33,145 @@
   "high_impact": [
     {
       "currency": "GBP",
-      "title": "Unemployment Rate",
+      "title": "CPI y/y",
       "time": "02:00 UTC",
-      "forecast": "4.6%",
-      "previous": "4.6%"
+      "forecast": "3.7%",
+      "previous": "3.6%"
     },
     {
       "currency": "USD",
-      "title": "Core PPI m/m",
-      "time": "08:30 UTC",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "currency": "USD",
-      "title": "PPI m/m",
+      "title": "Core Retail Sales m/m",
       "time": "08:30 UTC",
       "forecast": "-0.1%",
-      "previous": "0.3%"
+      "previous": "0.6%"
+    },
+    {
+      "currency": "USD",
+      "title": "Retail Sales m/m",
+      "time": "08:30 UTC",
+      "forecast": "0.0%",
+      "previous": "0.2%"
     }
   ],
   "low_impact": [
     {
-      "currency": "EUR",
-      "title": "German WPI m/m",
+      "currency": "GBP",
+      "title": "Core CPI y/y",
       "time": "02:00 UTC",
-      "forecast": "0.5%",
+      "forecast": "2.9%",
+      "previous": "2.8%"
+    },
+    {
+      "currency": "GBP",
+      "title": "PPI Input m/m",
+      "time": "02:00 UTC",
+      "forecast": "-0.5%",
+      "previous": "2.2%"
+    },
+    {
+      "currency": "GBP",
+      "title": "PPI Output m/m",
+      "time": "02:00 UTC",
+      "forecast": "-0.1%",
       "previous": "0.4%"
     },
     {
       "currency": "GBP",
-      "title": "Claimant Count Change",
+      "title": "RPI y/y",
       "time": "02:00 UTC",
-      "forecast": "25.3K",
-      "previous": "33.2K"
+      "forecast": "4.5%",
+      "previous": "4.2%"
+    },
+    {
+      "currency": "EUR",
+      "title": "Flash Manufacturing PMI",
+      "time": "04:00 UTC",
+      "forecast": "52.9",
+      "previous": "52.9"
+    },
+    {
+      "currency": "EUR",
+      "title": "Flash Services PMI",
+      "time": "04:00 UTC",
+      "forecast": "51.6",
+      "previous": "51.2"
     },
     {
       "currency": "GBP",
-      "title": "HMRC Payrolls Change",
-      "time": "02:00 UTC",
-      "forecast": "-10K",
-      "previous": "-34K"
+      "title": "HPI y/y",
+      "time": "04:30 UTC",
+      "forecast": "1.0%",
+      "previous": "1.2%"
     },
     {
       "currency": "EUR",
+      "title": "Italian Trade Balance",
+      "time": "05:00 UTC",
+      "forecast": "2.87B",
+      "previous": "2.08B"
+    },
+    {
+      "currency": "EUR",
+      "title": "Trade Balance",
+      "time": "05:00 UTC",
+      "forecast": "-5.2B",
+      "previous": "-8.7B"
+    },
+    {
+      "currency": "USD",
+      "title": "FOMC Member Bowman Speaks",
+      "time": "09:00 UTC",
+      "forecast": "-",
+      "previous": "-"
+    },
+    {
+      "currency": "USD",
+      "title": "Capacity Utilization Rate",
+      "time": "09:15 UTC",
+      "forecast": "76.7%",
+      "previous": "76.4%"
+    },
+    {
+      "currency": "USD",
       "title": "Industrial Production m/m",
-      "time": "05:00 UTC",
-      "forecast": "-0.1%",
-      "previous": "0.2%"
-    },
-    {
-      "currency": "EUR",
-      "title": "German ZEW Economic Sentiment",
-      "time": "05:00 UTC",
-      "forecast": "31.5",
-      "previous": "35.6"
-    },
-    {
-      "currency": "EUR",
-      "title": "ZEW Economic Sentiment",
-      "time": "05:00 UTC",
-      "forecast": "23.3",
-      "previous": "26.5"
+      "time": "09:15 UTC",
+      "forecast": "0.1%",
+      "previous": "-0.4%"
     },
     {
       "currency": "USD",
-      "title": "FOMC Member Bowman Speaks",
-      "time": "07:00 UTC",
-      "forecast": "-",
-      "previous": "-"
+      "title": "Flash Manufacturing PMI",
+      "time": "09:45 UTC",
+      "forecast": "54.0",
+      "previous": "54.5"
     },
     {
       "currency": "USD",
-      "title": "ADP Weekly Employment Change",
-      "time": "08:15 UTC",
-      "forecast": "-",
-      "previous": "9.0K"
+      "title": "Flash Services PMI",
+      "time": "09:45 UTC",
+      "forecast": "54.5",
+      "previous": "54.7"
     },
     {
       "currency": "USD",
-      "title": "Empire State Manufacturing Index",
-      "time": "08:30 UTC",
-      "forecast": "10.4",
-      "previous": "7.8"
-    },
-    {
-      "currency": "USD",
-      "title": "FOMC Member Bowman Speaks",
+      "title": "Business Inventories m/m",
       "time": "10:00 UTC",
-      "forecast": "-",
-      "previous": "-"
+      "forecast": "0.7%",
+      "previous": "0.5%"
     },
     {
       "currency": "USD",
-      "title": "FOMC Member Williams Speaks",
-      "time": "13:15 UTC",
-      "forecast": "-",
-      "previous": "-"
+      "title": "NAHB Housing Market Index",
+      "time": "10:00 UTC",
+      "forecast": "25",
+      "previous": "25"
     },
     {
       "currency": "USD",
-      "title": "TIC Long-Term Purchases",
-      "time": "16:00 UTC",
-      "forecast": "164.2B",
-      "previous": "155.3B"
-    },
-    {
-      "currency": "USD",
-      "title": "API Weekly Statistical Bulletin",
-      "time": "16:30 UTC",
-      "forecast": "-",
-      "previous": "-"
+      "title": "Crude Oil Inventories",
+      "time": "10:30 UTC",
+      "forecast": "2.1M",
+      "previous": "2.4M"
     }
   ]
 }
