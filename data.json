@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16 23:56 UTC",
+  "updated_at": "2026-12-17 00:36 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3681.9,
-      "pct_change": -0.73,
+      "price": 3679.5,
+      "pct_change": -0.8,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0675,
-      "pct_change": -0.81,
-      "alert": "Price Run \u25bc -0.81%"
+      "price": 1.0673,
+      "pct_change": -0.02,
+      "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 43999.49,
-      "pct_change": -0.5,
+      "price": 44364.75,
+      "pct_change": 0.86,
       "alert": null
     },
     {
@@ -33,145 +33,131 @@
   "high_impact": [
     {
       "currency": "GBP",
-      "title": "CPI y/y",
-      "time": "02:00 UTC",
-      "forecast": "3.7%",
-      "previous": "3.6%"
+      "title": "Monetary Policy Summary",
+      "time": "07:00 UTC",
+      "forecast": "-",
+      "previous": "-"
     },
     {
-      "currency": "USD",
-      "title": "Core Retail Sales m/m",
-      "time": "08:30 UTC",
-      "forecast": "-0.1%",
-      "previous": "0.6%"
+      "currency": "GBP",
+      "title": "MPC Official Bank Rate Votes",
+      "time": "07:00 UTC",
+      "forecast": "5-0-4",
+      "previous": "9-0-0"
     },
     {
-      "currency": "USD",
-      "title": "Retail Sales m/m",
-      "time": "08:30 UTC",
-      "forecast": "0.0%",
-      "previous": "0.2%"
+      "currency": "GBP",
+      "title": "Official Bank Rate",
+      "time": "07:00 UTC",
+      "forecast": "4.25%",
+      "previous": "4.00%"
+    },
+    {
+      "currency": "EUR",
+      "title": "Main Refinancing Rate",
+      "time": "08:15 UTC",
+      "forecast": "2.90%",
+      "previous": "2.65%"
+    },
+    {
+      "currency": "EUR",
+      "title": "Monetary Policy Statement",
+      "time": "08:15 UTC",
+      "forecast": "-",
+      "previous": "-"
+    },
+    {
+      "currency": "EUR",
+      "title": "ECB Press Conference",
+      "time": "08:45 UTC",
+      "forecast": "-",
+      "previous": "-"
     }
   ],
   "low_impact": [
     {
-      "currency": "GBP",
-      "title": "Core CPI y/y",
-      "time": "02:00 UTC",
-      "forecast": "2.9%",
-      "previous": "2.8%"
-    },
-    {
-      "currency": "GBP",
-      "title": "PPI Input m/m",
-      "time": "02:00 UTC",
-      "forecast": "-0.5%",
-      "previous": "2.2%"
-    },
-    {
-      "currency": "GBP",
-      "title": "PPI Output m/m",
-      "time": "02:00 UTC",
-      "forecast": "-0.1%",
-      "previous": "0.4%"
-    },
-    {
-      "currency": "GBP",
-      "title": "RPI y/y",
-      "time": "02:00 UTC",
-      "forecast": "4.5%",
-      "previous": "4.2%"
-    },
-    {
       "currency": "EUR",
-      "title": "Flash Manufacturing PMI",
+      "title": "German ifo Business Climate",
       "time": "04:00 UTC",
-      "forecast": "52.9",
-      "previous": "52.9"
+      "forecast": "90.9",
+      "previous": "90.6"
     },
     {
       "currency": "EUR",
-      "title": "Flash Services PMI",
-      "time": "04:00 UTC",
-      "forecast": "51.6",
-      "previous": "51.2"
+      "title": "Final Core CPI y/y",
+      "time": "05:00 UTC",
+      "forecast": "2.4%",
+      "previous": "2.4%"
+    },
+    {
+      "currency": "EUR",
+      "title": "Final CPI y/y",
+      "time": "05:00 UTC",
+      "forecast": "3.7%",
+      "previous": "3.7%"
     },
     {
       "currency": "GBP",
-      "title": "HPI y/y",
-      "time": "04:30 UTC",
-      "forecast": "1.0%",
-      "previous": "1.2%"
-    },
-    {
-      "currency": "EUR",
-      "title": "Italian Trade Balance",
-      "time": "05:00 UTC",
-      "forecast": "2.87B",
-      "previous": "2.08B"
-    },
-    {
-      "currency": "EUR",
-      "title": "Trade Balance",
-      "time": "05:00 UTC",
-      "forecast": "-5.2B",
-      "previous": "-8.7B"
-    },
-    {
-      "currency": "USD",
-      "title": "FOMC Member Bowman Speaks",
-      "time": "09:00 UTC",
+      "title": "BOE Inflation Letter",
+      "time": "07:00 UTC",
       "forecast": "-",
       "previous": "-"
     },
     {
       "currency": "USD",
-      "title": "Capacity Utilization Rate",
-      "time": "09:15 UTC",
-      "forecast": "76.7%",
-      "previous": "76.4%"
+      "title": "Building Permits",
+      "time": "08:30 UTC",
+      "forecast": "1.31M",
+      "previous": "1.30M"
     },
     {
       "currency": "USD",
-      "title": "Industrial Production m/m",
-      "time": "09:15 UTC",
-      "forecast": "0.1%",
-      "previous": "-0.4%"
+      "title": "Housing Starts",
+      "time": "08:30 UTC",
+      "forecast": "1.26M",
+      "previous": "1.31M"
     },
     {
       "currency": "USD",
-      "title": "Flash Manufacturing PMI",
-      "time": "09:45 UTC",
-      "forecast": "54.0",
-      "previous": "54.5"
+      "title": "Import Prices m/m",
+      "time": "08:30 UTC",
+      "forecast": "-0.4%",
+      "previous": "1.1%"
     },
     {
       "currency": "USD",
-      "title": "Flash Services PMI",
-      "time": "09:45 UTC",
-      "forecast": "54.5",
-      "previous": "54.7"
+      "title": "Unemployment Claims",
+      "time": "08:30 UTC",
+      "forecast": "195K",
+      "previous": "193K"
     },
     {
       "currency": "USD",
-      "title": "Business Inventories m/m",
+      "title": "Pending Home Sales m/m",
       "time": "10:00 UTC",
-      "forecast": "0.7%",
-      "previous": "0.5%"
+      "forecast": "0.2%",
+      "previous": "-4.7%"
     },
     {
       "currency": "USD",
-      "title": "NAHB Housing Market Index",
-      "time": "10:00 UTC",
-      "forecast": "25",
-      "previous": "25"
-    },
-    {
-      "currency": "USD",
-      "title": "Crude Oil Inventories",
+      "title": "Natural Gas Storage",
       "time": "10:30 UTC",
-      "forecast": "2.1M",
-      "previous": "2.4M"
+      "forecast": "-43B",
+      "previous": "-23B"
+    },
+    {
+      "currency": "GBP",
+      "title": "MPC Member Mann Speaks",
+      "time": "14:00 UTC",
+      "forecast": "-",
+      "previous": "-"
+    },
+    {
+      "currency": "GBP",
+      "title": "GfK Consumer Confidence",
+      "time": "19:01 UTC",
+      "forecast": "-21",
+      "previous": "-22"
     }
   ]
 }
