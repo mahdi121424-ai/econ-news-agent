@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 22:57 UTC",
+  "updated_at": "2026-12-19 07:39 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3675.1,
-      "pct_change": -0.43,
+      "price": 3677.9,
+      "pct_change": -0.35,
       "alert": null
     },
     {
@@ -18,9 +18,9 @@
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 45686.16,
-      "pct_change": 2.06,
-      "alert": null
+      "price": 47168.46,
+      "pct_change": 3.22,
+      "alert": "Price Run \u25b2 +3.22%"
     },
     {
       "name": "S&P 500",
@@ -31,55 +31,5 @@
     }
   ],
   "high_impact": [],
-  "low_impact": [
-    {
-      "currency": "EUR",
-      "title": "German GfK Consumer Climate",
-      "time": "02:00 UTC",
-      "forecast": "-29.7",
-      "previous": "-30.2"
-    },
-    {
-      "currency": "EUR",
-      "title": "German PPI m/m",
-      "time": "02:00 UTC",
-      "forecast": "-0.1%",
-      "previous": "1.4%"
-    },
-    {
-      "currency": "EUR",
-      "title": "Current Account",
-      "time": "04:00 UTC",
-      "forecast": "10.2B",
-      "previous": "12.5B"
-    },
-    {
-      "currency": "GBP",
-      "title": "CBI Industrial Order Expectations",
-      "time": "06:00 UTC",
-      "forecast": "-13",
-      "previous": "-12"
-    },
-    {
-      "currency": "USD",
-      "title": "Current Account",
-      "time": "08:30 UTC",
-      "forecast": "-328B",
-      "previous": "-246B"
-    },
-    {
-      "currency": "EUR",
-      "title": "Belgian NBB Business Climate",
-      "time": "09:00 UTC",
-      "forecast": "-14.1",
-      "previous": "-14.7"
-    },
-    {
-      "currency": "USD",
-      "title": "CB Leading Index m/m",
-      "time": "10:00 UTC",
-      "forecast": "-0.1%",
-      "previous": "-0.3%"
-    }
-  ]
+  "low_impact": []
 }
