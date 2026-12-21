@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-20 23:28 UTC",
+  "updated_at": "2026-12-21 00:05 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3683.3,
-      "pct_change": 0.01,
+      "price": 3691.4,
+      "pct_change": 0.23,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0671,
-      "pct_change": -0.58,
-      "alert": "Price Run \u25bc -0.58%"
+      "price": 1.0685,
+      "pct_change": 0.02,
+      "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 46308.84,
-      "pct_change": -1.56,
+      "price": 46390.51,
+      "pct_change": -0.02,
       "alert": null
     },
     {
@@ -31,5 +31,27 @@
     }
   ],
   "high_impact": [],
-  "low_impact": []
+  "low_impact": [
+    {
+      "currency": "EUR",
+      "title": "German Buba Monthly Report",
+      "time": "06:00 UTC",
+      "forecast": "-",
+      "previous": "-"
+    },
+    {
+      "currency": "GBP",
+      "title": "CBI Realized Sales",
+      "time": "06:00 UTC",
+      "forecast": "8",
+      "previous": "9"
+    },
+    {
+      "currency": "EUR",
+      "title": "Consumer Confidence",
+      "time": "10:00 UTC",
+      "forecast": "-17",
+      "previous": "-17"
+    }
+  ]
 }
