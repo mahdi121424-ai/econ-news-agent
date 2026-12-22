@@ -1,57 +1,85 @@
 {
-  "updated_at": "2026-12-21 23:30 UTC",
+  "updated_at": "2026-12-22 00:02 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3644.0,
+      "price": 3644.1,
       "pct_change": -1.12,
       "alert": "Price Run \u25bc -1.12%"
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0708,
-      "pct_change": 0.24,
+      "price": 1.0705,
+      "pct_change": -0.02,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 44875.02,
-      "pct_change": -3.29,
-      "alert": "Price Run \u25bc -3.29%"
+      "price": 44965.87,
+      "pct_change": -0.05,
+      "alert": null
     },
     {
       "name": "S&P 500",
       "tv_symbol": "SP:SPX",
       "price": 7348.54,
-      "pct_change": 0.08,
+      "pct_change": 0.04,
       "alert": null
     }
   ],
   "high_impact": [],
   "low_impact": [
     {
-      "currency": "EUR",
-      "title": "German Buba Monthly Report",
-      "time": "06:00 UTC",
-      "forecast": "-",
-      "previous": "-"
+      "currency": "GBP",
+      "title": "Current Account",
+      "time": "02:00 UTC",
+      "forecast": "-20.1B",
+      "previous": "-19.9B"
     },
     {
       "currency": "GBP",
-      "title": "CBI Realized Sales",
-      "time": "06:00 UTC",
-      "forecast": "8",
-      "previous": "9"
+      "title": "Final GDP q/q",
+      "time": "02:00 UTC",
+      "forecast": "0.7%",
+      "previous": "0.7%"
     },
     {
-      "currency": "EUR",
-      "title": "Consumer Confidence",
+      "currency": "GBP",
+      "title": "Public Sector Net Borrowing",
+      "time": "02:00 UTC",
+      "forecast": "10.9B",
+      "previous": "17.0B"
+    },
+    {
+      "currency": "GBP",
+      "title": "Revised Business Investment q/q",
+      "time": "02:00 UTC",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "currency": "USD",
+      "title": "ADP Weekly Employment Change",
+      "time": "08:15 UTC",
+      "forecast": "-",
+      "previous": "1.3K"
+    },
+    {
+      "currency": "USD",
+      "title": "Richmond Manufacturing Index",
       "time": "10:00 UTC",
-      "forecast": "-17",
-      "previous": "-17"
+      "forecast": "4",
+      "previous": "3"
+    },
+    {
+      "currency": "USD",
+      "title": "API Weekly Statistical Bulletin",
+      "time": "16:30 UTC",
+      "forecast": "-",
+      "previous": "-"
     }
   ]
 }
