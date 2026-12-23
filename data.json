@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-23 13:30 UTC",
+  "updated_at": "2026-12-23 14:39 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3612.1,
-      "pct_change": 0.41,
+      "price": 3592.0,
+      "pct_change": -0.15,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0679,
-      "pct_change": -0.25,
+      "price": 1.0673,
+      "pct_change": -0.3,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 47136.09,
-      "pct_change": -1.82,
-      "alert": null
+      "price": 46378.09,
+      "pct_change": -3.4,
+      "alert": "Price Run \u25bc -3.40%"
     },
     {
       "name": "S&P 500",
       "tv_symbol": "SP:SPX",
-      "price": 7315.88,
-      "pct_change": 0.03,
+      "price": 7320.51,
+      "pct_change": 0.05,
       "alert": null
     }
   ],
@@ -81,6 +81,13 @@
       "time": "08:30 UTC",
       "forecast": "0.3%",
       "previous": "0.3%"
+    },
+    {
+      "currency": "USD",
+      "title": "Unemployment Claims",
+      "time": "08:30 UTC",
+      "forecast": "190K",
+      "previous": "181K"
     },
     {
       "currency": "USD",
