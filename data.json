@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-22 23:58 UTC",
+  "updated_at": "2026-12-23 00:44 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3616.9,
-      "pct_change": 0.11,
+      "price": 3617.5,
+      "pct_change": 0.12,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0707,
-      "pct_change": -0.01,
+      "price": 1.0703,
+      "pct_change": -0.02,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 48005.03,
-      "pct_change": 6.7,
-      "alert": "Price Run \u25b2 +6.70%"
+      "price": 47561.03,
+      "pct_change": -0.86,
+      "alert": null
     },
     {
       "name": "S&P 500",
@@ -30,56 +30,78 @@
       "alert": null
     }
   ],
-  "high_impact": [],
-  "low_impact": [
+  "high_impact": [
     {
-      "currency": "GBP",
-      "title": "Current Account",
-      "time": "02:00 UTC",
-      "forecast": "-20.1B",
-      "previous": "-19.9B"
+      "currency": "USD",
+      "title": "Core PCE Price Index m/m",
+      "time": "08:30 UTC",
+      "forecast": "0.2%",
+      "previous": "0.3%"
     },
     {
-      "currency": "GBP",
+      "currency": "USD",
       "title": "Final GDP q/q",
+      "time": "08:30 UTC",
+      "forecast": "4.3%",
+      "previous": "4.3%"
+    }
+  ],
+  "low_impact": [
+    {
+      "currency": "EUR",
+      "title": "German Import Prices m/m",
       "time": "02:00 UTC",
-      "forecast": "0.7%",
+      "forecast": "-0.4%",
+      "previous": "1.8%"
+    },
+    {
+      "currency": "USD",
+      "title": "Core Durable Goods Orders m/m",
+      "time": "08:30 UTC",
+      "forecast": "0.4%",
+      "previous": "0.5%"
+    },
+    {
+      "currency": "USD",
+      "title": "Durable Goods Orders m/m",
+      "time": "08:30 UTC",
+      "forecast": "-0.7%",
+      "previous": "0.2%"
+    },
+    {
+      "currency": "USD",
+      "title": "Personal Income m/m",
+      "time": "08:30 UTC",
+      "forecast": "0.3%",
       "previous": "0.7%"
     },
     {
-      "currency": "GBP",
-      "title": "Public Sector Net Borrowing",
-      "time": "02:00 UTC",
-      "forecast": "10.9B",
-      "previous": "17.0B"
-    },
-    {
-      "currency": "GBP",
-      "title": "Revised Business Investment q/q",
-      "time": "02:00 UTC",
-      "forecast": "0.4%",
-      "previous": "0.4%"
+      "currency": "USD",
+      "title": "Personal Spending m/m",
+      "time": "08:30 UTC",
+      "forecast": "0.3%",
+      "previous": "0.3%"
     },
     {
       "currency": "USD",
-      "title": "ADP Weekly Employment Change",
-      "time": "08:15 UTC",
-      "forecast": "-",
-      "previous": "1.3K"
-    },
-    {
-      "currency": "USD",
-      "title": "Richmond Manufacturing Index",
+      "title": "New Home Sales",
       "time": "10:00 UTC",
-      "forecast": "4",
-      "previous": "3"
+      "forecast": "655K",
+      "previous": "701K"
     },
     {
       "currency": "USD",
-      "title": "API Weekly Statistical Bulletin",
-      "time": "16:30 UTC",
-      "forecast": "-",
-      "previous": "-"
+      "title": "Crude Oil Inventories",
+      "time": "10:30 UTC",
+      "forecast": "-0.9M",
+      "previous": "-2.1M"
+    },
+    {
+      "currency": "USD",
+      "title": "Natural Gas Storage",
+      "time": "12:00 UTC",
+      "forecast": "-100B",
+      "previous": "-55B"
     }
   ]
 }
