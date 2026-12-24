@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23 23:57 UTC",
+  "updated_at": "2026-12-24 00:38 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3636.9,
-      "pct_change": 1.1,
-      "alert": "Price Run \u25b2 +1.10%"
+      "price": 3632.1,
+      "pct_change": 0.96,
+      "alert": "Price Run \u25b2 +0.96%"
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0677,
-      "pct_change": -0.27,
+      "price": 1.0678,
+      "pct_change": 0.01,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 46955.52,
-      "pct_change": -2.19,
+      "price": 47075.71,
+      "pct_change": 0.17,
       "alert": null
     },
     {
@@ -30,85 +30,6 @@
       "alert": null
     }
   ],
-  "high_impact": [
-    {
-      "currency": "USD",
-      "title": "Core PCE Price Index m/m",
-      "time": "08:30 UTC",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "currency": "USD",
-      "title": "Final GDP q/q",
-      "time": "08:30 UTC",
-      "forecast": "4.3%",
-      "previous": "4.3%"
-    }
-  ],
-  "low_impact": [
-    {
-      "currency": "EUR",
-      "title": "German Import Prices m/m",
-      "time": "02:00 UTC",
-      "forecast": "-0.4%",
-      "previous": "1.8%"
-    },
-    {
-      "currency": "USD",
-      "title": "Core Durable Goods Orders m/m",
-      "time": "08:30 UTC",
-      "forecast": "0.4%",
-      "previous": "0.5%"
-    },
-    {
-      "currency": "USD",
-      "title": "Durable Goods Orders m/m",
-      "time": "08:30 UTC",
-      "forecast": "-0.7%",
-      "previous": "0.2%"
-    },
-    {
-      "currency": "USD",
-      "title": "Personal Income m/m",
-      "time": "08:30 UTC",
-      "forecast": "0.3%",
-      "previous": "0.7%"
-    },
-    {
-      "currency": "USD",
-      "title": "Personal Spending m/m",
-      "time": "08:30 UTC",
-      "forecast": "0.3%",
-      "previous": "0.3%"
-    },
-    {
-      "currency": "USD",
-      "title": "Unemployment Claims",
-      "time": "08:30 UTC",
-      "forecast": "190K",
-      "previous": "181K"
-    },
-    {
-      "currency": "USD",
-      "title": "New Home Sales",
-      "time": "10:00 UTC",
-      "forecast": "655K",
-      "previous": "701K"
-    },
-    {
-      "currency": "USD",
-      "title": "Crude Oil Inventories",
-      "time": "10:30 UTC",
-      "forecast": "-0.9M",
-      "previous": "-2.1M"
-    },
-    {
-      "currency": "USD",
-      "title": "Natural Gas Storage",
-      "time": "12:00 UTC",
-      "forecast": "-100B",
-      "previous": "-55B"
-    }
-  ]
+  "high_impact": [],
+  "low_impact": []
 }
