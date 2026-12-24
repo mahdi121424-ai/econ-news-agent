@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-24 15:36 UTC",
+  "updated_at": "2026-12-24 16:34 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3658.8,
-      "pct_change": 0.19,
+      "price": 3648.3,
+      "pct_change": -0.1,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0714,
-      "pct_change": 0.34,
+      "price": 1.0709,
+      "pct_change": 0.3,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 49503.77,
-      "pct_change": 5.34,
-      "alert": "Price Run \u25b2 +5.34%"
+      "price": 49707.25,
+      "pct_change": 5.77,
+      "alert": "Price Run \u25b2 +5.77%"
     },
     {
       "name": "S&P 500",
       "tv_symbol": "SP:SPX",
-      "price": 7432.86,
-      "pct_change": 0.49,
+      "price": 7435.15,
+      "pct_change": 0.52,
       "alert": null
     }
   ],
