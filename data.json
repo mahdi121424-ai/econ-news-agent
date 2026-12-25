@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:29 UTC",
+  "updated_at": "2026-12-25 12:03 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
@@ -18,8 +18,8 @@
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 50221.2,
-      "pct_change": 2.06,
+      "price": 50271.46,
+      "pct_change": 2.17,
       "alert": null
     },
     {
