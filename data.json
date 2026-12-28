@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-27 23:20 UTC",
+  "updated_at": "2026-12-28 03:01 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3649.0,
-      "pct_change": -0.29,
-      "alert": null
+      "price": 3609.0,
+      "pct_change": -1.39,
+      "alert": "Price Run \u25bc -1.39%"
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0704,
-      "pct_change": -0.03,
+      "price": 1.0688,
+      "pct_change": -0.11,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 49189.29,
-      "pct_change": -0.23,
+      "price": 48547.5,
+      "pct_change": -1.39,
       "alert": null
     },
     {
@@ -31,5 +31,20 @@
     }
   ],
   "high_impact": [],
-  "low_impact": []
+  "low_impact": [
+    {
+      "currency": "USD",
+      "title": "Goods Trade Balance",
+      "time": "08:30 UTC",
+      "forecast": "-145.7B",
+      "previous": "-149.5B"
+    },
+    {
+      "currency": "USD",
+      "title": "Prelim Wholesale Inventories m/m",
+      "time": "08:30 UTC",
+      "forecast": "0.5%",
+      "previous": "0.9%"
+    }
+  ]
 }
