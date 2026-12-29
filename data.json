@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-28 22:49 UTC",
+  "updated_at": "2026-12-29 04:31 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3607.0,
-      "pct_change": -0.62,
+      "price": 3624.0,
+      "pct_change": -0.15,
       "alert": null
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0673,
-      "pct_change": -0.25,
+      "price": 1.0668,
+      "pct_change": -0.07,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 48633.69,
-      "pct_change": -1.21,
+      "price": 49168.74,
+      "pct_change": 0.41,
       "alert": null
     },
     {
@@ -34,17 +34,24 @@
   "low_impact": [
     {
       "currency": "USD",
-      "title": "Goods Trade Balance",
-      "time": "08:30 UTC",
-      "forecast": "-145.7B",
-      "previous": "-149.5B"
+      "title": "HPI m/m",
+      "time": "09:00 UTC",
+      "forecast": "0.1%",
+      "previous": "0.0%"
     },
     {
       "currency": "USD",
-      "title": "Prelim Wholesale Inventories m/m",
-      "time": "08:30 UTC",
-      "forecast": "0.5%",
-      "previous": "0.9%"
+      "title": "S&P/CS Composite-20 HPI y/y",
+      "time": "09:00 UTC",
+      "forecast": "2.4%",
+      "previous": "2.6%"
+    },
+    {
+      "currency": "USD",
+      "title": "API Weekly Statistical Bulletin",
+      "time": "16:30 UTC",
+      "forecast": "-",
+      "previous": "-"
     }
   ]
 }
