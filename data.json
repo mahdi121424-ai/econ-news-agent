@@ -1,57 +1,86 @@
 {
-  "updated_at": "2026-12-29 20:54 UTC",
+  "updated_at": "2026-12-30 01:44 UTC",
   "markets": [
     {
       "name": "Gold (XAU/USD)",
       "tv_symbol": "OANDA:XAUUSD",
-      "price": 3558.6,
+      "price": 3559.3,
       "pct_change": -1.64,
       "alert": "Price Run \u25bc -1.64%"
     },
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0629,
-      "pct_change": -0.44,
+      "price": 1.0627,
+      "pct_change": -0.03,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 47892.15,
-      "pct_change": -2.2,
+      "price": 48263.75,
+      "pct_change": 0.49,
       "alert": null
     },
     {
       "name": "S&P 500",
       "tv_symbol": "SP:SPX",
-      "price": 7393.01,
-      "pct_change": -0.19,
+      "price": 7393.38,
+      "pct_change": -0.18,
       "alert": null
     }
   ],
-  "high_impact": [],
-  "low_impact": [
+  "high_impact": [
     {
       "currency": "USD",
-      "title": "HPI m/m",
-      "time": "09:00 UTC",
-      "forecast": "0.1%",
-      "previous": "0.0%"
-    },
-    {
-      "currency": "USD",
-      "title": "S&P/CS Composite-20 HPI y/y",
-      "time": "09:00 UTC",
-      "forecast": "2.4%",
-      "previous": "2.6%"
-    },
-    {
-      "currency": "USD",
-      "title": "API Weekly Statistical Bulletin",
-      "time": "16:30 UTC",
+      "title": "FOMC Meeting Minutes",
+      "time": "14:00 UTC",
       "forecast": "-",
       "previous": "-"
+    }
+  ],
+  "low_impact": [
+    {
+      "currency": "GBP",
+      "title": "Nationwide HPI m/m",
+      "time": "02:00 UTC",
+      "forecast": "-0.1%",
+      "previous": "-0.2%"
+    },
+    {
+      "currency": "EUR",
+      "title": "Spanish Flash CPI y/y",
+      "time": "03:00 UTC",
+      "forecast": "3.7%",
+      "previous": "4.1%"
+    },
+    {
+      "currency": "EUR",
+      "title": "M3 Money Supply y/y",
+      "time": "04:00 UTC",
+      "forecast": "3.5%",
+      "previous": "3.6%"
+    },
+    {
+      "currency": "EUR",
+      "title": "Private Loans y/y",
+      "time": "04:00 UTC",
+      "forecast": "3.1%",
+      "previous": "3.1%"
+    },
+    {
+      "currency": "USD",
+      "title": "Chicago PMI",
+      "time": "09:45 UTC",
+      "forecast": "56.2",
+      "previous": "57.4"
+    },
+    {
+      "currency": "USD",
+      "title": "Crude Oil Inventories",
+      "time": "10:30 UTC",
+      "forecast": "0.5M",
+      "previous": "0.8M"
     }
   ]
 }
