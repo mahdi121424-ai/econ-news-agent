@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-30 22:36 UTC",
+  "updated_at": "2026-12-31 03:16 UTC",
   "markets": [
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0603,
-      "pct_change": -0.25,
+      "price": 1.06,
+      "pct_change": 0.0,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 49556.94,
-      "pct_change": 3.18,
-      "alert": "Price Run \u25b2 +3.18%"
+      "price": 50809.82,
+      "pct_change": 1.71,
+      "alert": null
     },
     {
       "name": "S&P 500",
@@ -23,57 +23,21 @@
       "alert": null
     }
   ],
-  "high_impact": [
-    {
-      "currency": "USD",
-      "title": "FOMC Meeting Minutes",
-      "time": "14:00 UTC",
-      "forecast": "-",
-      "previous": "-"
-    }
-  ],
+  "high_impact": [],
   "low_impact": [
     {
-      "currency": "GBP",
-      "title": "Nationwide HPI m/m",
-      "time": "02:00 UTC",
-      "forecast": "-0.1%",
-      "previous": "-0.2%"
-    },
-    {
-      "currency": "EUR",
-      "title": "Spanish Flash CPI y/y",
-      "time": "03:00 UTC",
-      "forecast": "3.7%",
-      "previous": "4.1%"
-    },
-    {
-      "currency": "EUR",
-      "title": "M3 Money Supply y/y",
-      "time": "04:00 UTC",
-      "forecast": "3.5%",
-      "previous": "3.6%"
-    },
-    {
-      "currency": "EUR",
-      "title": "Private Loans y/y",
-      "time": "04:00 UTC",
-      "forecast": "3.1%",
-      "previous": "3.1%"
+      "currency": "USD",
+      "title": "Unemployment Claims",
+      "time": "08:30 UTC",
+      "forecast": "188K",
+      "previous": "181K"
     },
     {
       "currency": "USD",
-      "title": "Chicago PMI",
-      "time": "09:45 UTC",
-      "forecast": "56.2",
-      "previous": "57.4"
-    },
-    {
-      "currency": "USD",
-      "title": "Crude Oil Inventories",
+      "title": "Natural Gas Storage",
       "time": "10:30 UTC",
-      "forecast": "0.5M",
-      "previous": "0.8M"
+      "forecast": "-92B",
+      "previous": "-101B"
     }
   ]
 }
