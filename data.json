@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-31 15:01 UTC",
+  "updated_at": "2026-12-31 18:55 UTC",
   "markets": [
     {
       "name": "EUR/USD",
       "tv_symbol": "FX:EURUSD",
-      "price": 1.0574,
-      "pct_change": -0.24,
+      "price": 1.0549,
+      "pct_change": -0.49,
       "alert": null
     },
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 50667.58,
-      "pct_change": 1.42,
+      "price": 49096.24,
+      "pct_change": -1.72,
       "alert": null
     },
     {
       "name": "S&P 500",
       "tv_symbol": "SP:SPX",
-      "price": 7300.29,
-      "pct_change": -0.19,
-      "alert": null
+      "price": 7238.82,
+      "pct_change": -1.03,
+      "alert": "Price Run \u25bc -1.03%"
     }
   ],
   "high_impact": [],
