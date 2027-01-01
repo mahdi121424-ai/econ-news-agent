@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 05:22 UTC",
+  "updated_at": "2027-01-01 13:51 UTC",
   "markets": [
     {
       "name": "EUR/USD",
@@ -11,8 +11,8 @@
     {
       "name": "Bitcoin (BTC)",
       "tv_symbol": "BINANCE:BTCUSDT",
-      "price": 49084.77,
-      "pct_change": -0.47,
+      "price": 49509.61,
+      "pct_change": 0.39,
       "alert": null
     },
     {
